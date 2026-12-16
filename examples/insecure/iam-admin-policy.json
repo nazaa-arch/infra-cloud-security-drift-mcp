@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EmergencyWildcardAdmin",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "PassRoleWithoutGuardrail",
+      "Effect": "Allow",
+      "Action": ["iam:PassRole", "sts:AssumeRole"],
+      "Resource": "arn:aws:iam::123456789012:role/deploy-role"
+    }
+  ]
+}
