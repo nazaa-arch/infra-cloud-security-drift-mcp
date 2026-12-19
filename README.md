@@ -1,5 +1,7 @@
 # Infra & Cloud Security Drift-Tracker MCP (`infra-cloud-security-drift-mcp`)
 
+[![CI](https://github.com/nazaa-arch/infra-cloud-security-drift-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/infra-cloud-security-drift-mcp/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A **strictly read-only Model Context Protocol (MCP) server and CLI** inspired by the AWS Security Architect Agent (SA3) pattern. It audits **IAM**, **Docker**, and **Kubernetes** configurations inside coding IDEs and CI pipelines, tracks **cross-session security drift** against a cryptographic baseline snapshot, and enforces **human-authorized approval gates** before unapproved drift can be promoted or deployed.
 
 ---
