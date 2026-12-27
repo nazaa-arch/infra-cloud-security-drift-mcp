@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "infra-cloud-security-drift-mcp"
-version = "0.1.0"
+version = "1.0.0"
 description = "Read-only MCP server auditing IAM, Docker, and Kubernetes configs and tracking security drift with approval gates."
 readme = "README.md"
 license = { text = "MIT" }

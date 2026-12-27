@@ -1,6 +1,6 @@
 {
   "name": "infra-cloud-security-drift-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Read-only MCP server and Next.js drift dashboard auditing IAM, Docker, and Kubernetes configs with approval gates.",
   "scripts": {
